@@ -17,13 +17,13 @@
   "devDependencies": {
     "@types/node": "^26.1.2",
     "@vitejs/plugin-react": "^6.0.5",
-    "@vitest/browser-playwright": "^4.1.10",
+    "@vitest/browser-playwright": "^4.1.12",
     "oxfmt": "^0.59.0",
     "oxlint": "^1.74.0",
     "playwright": "^1.61.1",
     "tsdown": "^0.22.9",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.10",
+    "vitest": "^4.1.12",
     "wrangler": "^4.112.0"
   },
   "engines": {
