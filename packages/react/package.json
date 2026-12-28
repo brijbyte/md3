@@ -54,7 +54,7 @@
     "postcss-modules": "^9.0.1",
     "tsdown": "^0.22.9",
     "typed-css-modules": "^0.9.1",
-    "vitest": "^4.1.10"
+    "vitest": "^4.1.12"
   },
   "peerDependencies": {
     "@base-ui/react": "^1.0.0",
